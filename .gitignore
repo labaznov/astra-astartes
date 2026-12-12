@@ -1,0 +1,17 @@
+build/
+.venv/
+__pycache__/
+*.py[cod]
+*.exe
+*.obj
+*.lib
+*.dll
+*.exp
+*.so
+*.dylib
+*.ppm
+*.wav
+*.mp4
+*.m4a
+*.zip
+.DS_Store
